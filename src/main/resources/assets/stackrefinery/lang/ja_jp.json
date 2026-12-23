@@ -1,0 +1,10 @@
+{
+  "gui.stackrefinery.consolidate.tooltip": "近くの収納をまとめる",
+  "message.stackrefinery.busy": "すでに整理中です！",
+  "config.stackrefinery.title": "Stack Refineryの設定",
+  "config.stackrefinery.radius": "検索範囲：%sブロック",
+  "config.stackrefinery.barrels": "樽を含める",
+  "config.stackrefinery.animations": "アイテムのアニメーション",
+  "config.stackrefinery.speed": "アニメーション速度：%s",
+  "config.stackrefinery.button": "まとめるボタンを表示"
+}

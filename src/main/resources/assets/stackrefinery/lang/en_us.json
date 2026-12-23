@@ -1,3 +1,10 @@
 {
-  "gui.stackrefinery.consolidate.tooltip": "Consolidate Items"
+  "gui.stackrefinery.consolidate.tooltip": "Consolidate nearby containers",
+  "message.stackrefinery.busy": "A consolidation is already in progress!",
+  "config.stackrefinery.title": "Stack Refinery Settings",
+  "config.stackrefinery.radius": "Scan radius: %s blocks",
+  "config.stackrefinery.barrels": "Include barrels",
+  "config.stackrefinery.animations": "Show item animations",
+  "config.stackrefinery.speed": "Animation speed: %s",
+  "config.stackrefinery.button": "Show consolidation button"
 }

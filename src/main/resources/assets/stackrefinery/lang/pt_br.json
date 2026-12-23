@@ -1,0 +1,10 @@
+{
+  "gui.stackrefinery.consolidate.tooltip": "Agrupar itens de recipientes próximos",
+  "message.stackrefinery.busy": "Os itens já estão sendo agrupados!",
+  "config.stackrefinery.title": "Configurações do Stack Refinery",
+  "config.stackrefinery.radius": "Raio de busca (blocos): %s",
+  "config.stackrefinery.barrels": "Incluir barris",
+  "config.stackrefinery.animations": "Mostrar animações",
+  "config.stackrefinery.speed": "Velocidade da animação: %s",
+  "config.stackrefinery.button": "Botão de agrupar"
+}

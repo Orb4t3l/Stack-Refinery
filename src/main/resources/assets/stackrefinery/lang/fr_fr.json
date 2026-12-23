@@ -1,0 +1,10 @@
+{
+  "gui.stackrefinery.consolidate.tooltip": "Regrouper les conteneurs à proximité",
+  "message.stackrefinery.busy": "Un regroupement est déjà en cours !",
+  "config.stackrefinery.title": "Paramètres de Stack Refinery",
+  "config.stackrefinery.radius": "Rayon de recherche (blocs) : %s",
+  "config.stackrefinery.barrels": "Inclure les tonneaux",
+  "config.stackrefinery.animations": "Animations d’objets",
+  "config.stackrefinery.speed": "Vitesse d’animation : %s",
+  "config.stackrefinery.button": "Bouton de regroupement"
+}

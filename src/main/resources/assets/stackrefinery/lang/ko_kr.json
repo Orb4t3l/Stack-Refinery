@@ -1,0 +1,10 @@
+{
+  "gui.stackrefinery.consolidate.tooltip": "주변 보관함 아이템 합치기",
+  "message.stackrefinery.busy": "이미 아이템을 합치는 중입니다!",
+  "config.stackrefinery.title": "Stack Refinery 설정",
+  "config.stackrefinery.radius": "탐색 반경: %s블록",
+  "config.stackrefinery.barrels": "통 포함",
+  "config.stackrefinery.animations": "아이템 애니메이션 표시",
+  "config.stackrefinery.speed": "애니메이션 속도: %s",
+  "config.stackrefinery.button": "합치기 버튼 표시"
+}

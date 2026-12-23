@@ -1,0 +1,10 @@
+{
+  "gui.stackrefinery.consolidate.tooltip": "Scal przedmioty w pobliskich pojemnikach",
+  "message.stackrefinery.busy": "Scalanie już trwa!",
+  "config.stackrefinery.title": "Ustawienia Stack Refinery",
+  "config.stackrefinery.radius": "Promień skanowania (w blokach): %s",
+  "config.stackrefinery.barrels": "Uwzględniaj beczki",
+  "config.stackrefinery.animations": "Animacje przedmiotów",
+  "config.stackrefinery.speed": "Szybkość animacji: %s",
+  "config.stackrefinery.button": "Przycisk scalania"
+}

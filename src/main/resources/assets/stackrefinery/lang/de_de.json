@@ -1,0 +1,10 @@
+{
+  "gui.stackrefinery.consolidate.tooltip": "Behälter in der Nähe zusammenführen",
+  "message.stackrefinery.busy": "Es wird bereits zusammengeführt!",
+  "config.stackrefinery.title": "Stack-Refinery-Einstellungen",
+  "config.stackrefinery.radius": "Suchradius (Blöcke): %s",
+  "config.stackrefinery.barrels": "Fässer einbeziehen",
+  "config.stackrefinery.animations": "Item-Animationen",
+  "config.stackrefinery.speed": "Animationstempo: %s",
+  "config.stackrefinery.button": "Sortierknopf anzeigen"
+}

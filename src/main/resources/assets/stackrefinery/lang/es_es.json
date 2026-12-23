@@ -1,0 +1,10 @@
+{
+  "gui.stackrefinery.consolidate.tooltip": "Agrupar objetos de contenedores cercanos",
+  "message.stackrefinery.busy": "¡Ya se están agrupando los objetos!",
+  "config.stackrefinery.title": "Ajustes de Stack Refinery",
+  "config.stackrefinery.radius": "Radio de búsqueda (bloques): %s",
+  "config.stackrefinery.barrels": "Incluir barriles",
+  "config.stackrefinery.animations": "Mostrar animaciones",
+  "config.stackrefinery.speed": "Velocidad de animación: %s",
+  "config.stackrefinery.button": "Botón de agrupar"
+}

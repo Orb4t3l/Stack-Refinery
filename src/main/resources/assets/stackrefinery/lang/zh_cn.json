@@ -1,0 +1,10 @@
+{
+  "gui.stackrefinery.consolidate.tooltip": "整合附近容器中的物品",
+  "message.stackrefinery.busy": "正在整合中，请稍候！",
+  "config.stackrefinery.title": "Stack Refinery 设置",
+  "config.stackrefinery.radius": "扫描半径：%s格",
+  "config.stackrefinery.barrels": "包括木桶",
+  "config.stackrefinery.animations": "显示物品动画",
+  "config.stackrefinery.speed": "动画速度：%s",
+  "config.stackrefinery.button": "显示整合按钮"
+}

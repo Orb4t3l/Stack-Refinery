@@ -1,0 +1,10 @@
+{
+  "gui.stackrefinery.consolidate.tooltip": "Raggruppa gli oggetti nei contenitori vicini",
+  "message.stackrefinery.busy": "Raggruppamento già in corso!",
+  "config.stackrefinery.title": "Impostazioni di Stack Refinery",
+  "config.stackrefinery.radius": "Raggio di ricerca (blocchi): %s",
+  "config.stackrefinery.barrels": "Includi barili",
+  "config.stackrefinery.animations": "Mostra animazioni",
+  "config.stackrefinery.speed": "Velocità animazione: %s",
+  "config.stackrefinery.button": "Pulsante Raggruppa"
+}

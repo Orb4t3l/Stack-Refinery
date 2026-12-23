@@ -1,0 +1,10 @@
+{
+  "gui.stackrefinery.consolidate.tooltip": "Объединить предметы в хранилищах рядом",
+  "message.stackrefinery.busy": "Объединение уже выполняется!",
+  "config.stackrefinery.title": "Настройки Stack Refinery",
+  "config.stackrefinery.radius": "Радиус поиска (в блоках): %s",
+  "config.stackrefinery.barrels": "Учитывать бочки",
+  "config.stackrefinery.animations": "Анимация предметов",
+  "config.stackrefinery.speed": "Скорость анимации: %s",
+  "config.stackrefinery.button": "Кнопка объединения"
+}

@@ -1,7 +1,7 @@
 package com.orbital.stackrefinery.tracking;
 
 import com.orbital.stackrefinery.StackRefinery;
-import com.orbital.stackrefinery.config.RefineryConfig;
+import com.orbital.stackrefinery.Config;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
@@ -43,7 +43,7 @@ public class ChestTracker {
     }
 
     private static List<BlockPos> doScan(ServerLevel level, ServerPlayer player) {
-        int radius = RefineryConfig.getRadius();
+        int radius = Config.getRadius();
         BlockPos origin = player.blockPosition();
         List<BlockPos> found = new ArrayList<>();
 

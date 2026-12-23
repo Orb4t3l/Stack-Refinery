@@ -17,7 +17,8 @@ public class ModEntities {
             ENTITIES.register("conveyor_item", () -> EntityType.Builder
                     .<ConveyorItemEntity>of(ConveyorItemEntity::new, MobCategory.MISC)
                     .sized(0.25f, 0.25f)
-                    .clientTrackingRange(32)
-                    .updateInterval(3)
+                    .clientTrackingRange(8)
+                    .updateInterval(Integer.MAX_VALUE)
+                    .noSave()
                     .build("conveyor_item"));
 }
